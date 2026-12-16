@@ -1,0 +1,205 @@
+{
+ "updated": "2026-12-16T10:11:22Z",
+ "items": [
+  {
+   "kind": "gb",
+   "label": "GB seven-day scorecard",
+   "date": "2026-12-14",
+   "src": "media/gb-2026-12-14.mp4",
+   "poster": "media/gb-2026-12-14.jpg",
+   "duration_s": 36.6
+  },
+  {
+   "kind": "gb",
+   "label": "GB seven-day scorecard",
+   "date": "2026-12-15",
+   "src": "media/gb-2026-12-15.mp4",
+   "poster": "media/gb-2026-12-15.jpg",
+   "duration_s": 36.6
+  },
+  {
+   "kind": "news",
+   "label": "TR energy news",
+   "date": "2026-11-17",
+   "src": "media/news-2026-11-17.mp4",
+   "poster": "media/news-2026-11-17.jpg",
+   "duration_s": 72.2
+  },
+  {
+   "kind": "news",
+   "label": "TR energy news",
+   "date": "2026-11-18",
+   "src": "media/news-2026-11-18.mp4",
+   "poster": "media/news-2026-11-18.jpg",
+   "duration_s": 95.5
+  },
+  {
+   "kind": "news",
+   "label": "TR energy news",
+   "date": "2026-11-19",
+   "src": "media/news-2026-11-19.mp4",
+   "poster": "media/news-2026-11-19.jpg",
+   "duration_s": 83.9
+  },
+  {
+   "kind": "news",
+   "label": "TR energy news",
+   "date": "2026-11-22",
+   "src": "media/news-2026-11-22.mp4",
+   "poster": "media/news-2026-11-22.jpg",
+   "duration_s": 72.2
+  },
+  {
+   "kind": "news",
+   "label": "TR energy news",
+   "date": "2026-11-24",
+   "src": "media/news-2026-11-24.mp4",
+   "poster": "media/news-2026-11-24.jpg",
+   "duration_s": 107.2
+  },
+  {
+   "kind": "news",
+   "label": "TR energy news",
+   "date": "2026-11-25",
+   "src": "media/news-2026-11-25.mp4",
+   "poster": "media/news-2026-11-25.jpg",
+   "duration_s": 72.2
+  },
+  {
+   "kind": "news",
+   "label": "TR energy news",
+   "date": "2026-11-26",
+   "src": "media/news-2026-11-26.mp4",
+   "poster": "media/news-2026-11-26.jpg",
+   "duration_s": 72.2
+  },
+  {
+   "kind": "news",
+   "label": "TR energy news",
+   "date": "2026-11-27",
+   "src": "media/news-2026-11-27.mp4",
+   "poster": "media/news-2026-11-27.jpg",
+   "duration_s": 72.2
+  },
+  {
+   "kind": "news",
+   "label": "TR energy news",
+   "date": "2026-11-28",
+   "src": "media/news-2026-11-28.mp4",
+   "poster": "media/news-2026-11-28.jpg",
+   "duration_s": 95.5
+  },
+  {
+   "kind": "news",
+   "label": "TR energy news",
+   "date": "2026-11-29",
+   "src": "media/news-2026-11-29.mp4",
+   "poster": "media/news-2026-11-29.jpg",
+   "duration_s": 83.9
+  },
+  {
+   "kind": "news",
+   "label": "TR energy news",
+   "date": "2026-12-02",
+   "src": "media/news-2026-12-02.mp4",
+   "poster": "media/news-2026-12-02.jpg",
+   "duration_s": 95.5
+  },
+  {
+   "kind": "news",
+   "label": "TR energy news",
+   "date": "2026-12-04",
+   "src": "media/news-2026-12-04.mp4",
+   "poster": "media/news-2026-12-04.jpg",
+   "duration_s": 107.2
+  },
+  {
+   "kind": "news",
+   "label": "TR energy news",
+   "date": "2026-12-06",
+   "src": "media/news-2026-12-06.mp4",
+   "poster": "media/news-2026-12-06.jpg",
+   "duration_s": 95.5
+  },
+  {
+   "kind": "news",
+   "label": "TR energy news",
+   "date": "2026-12-07",
+   "src": "media/news-2026-12-07.mp4",
+   "poster": "media/news-2026-12-07.jpg",
+   "duration_s": 83.9
+  },
+  {
+   "kind": "news",
+   "label": "TR energy news",
+   "date": "2026-12-09",
+   "src": "media/news-2026-12-09.mp4",
+   "poster": "media/news-2026-12-09.jpg",
+   "duration_s": 107.2
+  },
+  {
+   "kind": "news",
+   "label": "TR energy news",
+   "date": "2026-12-10",
+   "src": "media/news-2026-12-10.mp4",
+   "poster": "media/news-2026-12-10.jpg",
+   "duration_s": 72.2
+  },
+  {
+   "kind": "news",
+   "label": "TR energy news",
+   "date": "2026-12-12",
+   "src": "media/news-2026-12-12.mp4",
+   "poster": "media/news-2026-12-12.jpg",
+   "duration_s": 107.2
+  },
+  {
+   "kind": "news",
+   "label": "TR energy news",
+   "date": "2026-12-14",
+   "src": "media/news-2026-12-14.mp4",
+   "poster": "media/news-2026-12-14.jpg",
+   "duration_s": 107.2
+  },
+  {
+   "kind": "news",
+   "label": "TR energy news",
+   "date": "2026-12-15",
+   "src": "media/news-2026-12-15.mp4",
+   "poster": "media/news-2026-12-15.jpg",
+   "duration_s": 83.9
+  },
+  {
+   "kind": "news",
+   "label": "TR energy news",
+   "date": "2026-12-16",
+   "src": "media/news-2026-12-16.mp4",
+   "poster": "media/news-2026-12-16.jpg",
+   "duration_s": 83.9
+  },
+  {
+   "kind": "tr",
+   "label": "TR day-end scorecard",
+   "date": "2026-12-15",
+   "src": "media/tr-2026-12-15.mp4",
+   "poster": "media/tr-2026-12-15.jpg",
+   "duration_s": 42.9
+  },
+  {
+   "kind": "tr-outlook",
+   "label": "TR net load outlook",
+   "date": "2026-11-20",
+   "src": "media/tr-outlook-2026-11-20.mp4",
+   "poster": "media/tr-outlook-2026-11-20.jpg",
+   "duration_s": 33.8
+  },
+  {
+   "kind": "tr-outlook",
+   "label": "TR net load outlook",
+   "date": "2026-12-17",
+   "src": "media/tr-outlook-2026-12-17.mp4",
+   "poster": "media/tr-outlook-2026-12-17.jpg",
+   "duration_s": 24.6
+  }
+ ]
+}
